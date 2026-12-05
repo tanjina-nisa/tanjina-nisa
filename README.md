@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=1200&color=2DD4BF&center=true&vCenter=true&width=640&height=50&lines=Machine+learning+%26+NLP+engineer;Full-stack+web+developer;Embedded+systems+builder" alt="Typing intro" />
 
-**Tanjina Akter Nisa**
+### Tanjina Akter Nisa
 
 Final-year CSE student at the University of Asia Pacific, Dhaka
 
@@ -10,39 +10,49 @@ Final-year CSE student at the University of Asia Pacific, Dhaka
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0F766E?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanjina-nisa-07b3b6277/)
 [![Email](https://img.shields.io/badge/Email-Contact-0F766E?style=flat-square&logo=gmail&logoColor=white)](mailto:tanjinanisa2002@gmail.com)
 
+![CGPA](https://img.shields.io/badge/CGPA-3.58%20%2F%204.00-0F766E?style=flat-square)
+![Internships](https://img.shields.io/badge/Internships-2%20in%202026-0F766E?style=flat-square)
+![Live projects](https://img.shields.io/badge/Live%20projects-3-0F766E?style=flat-square)
+![Status](https://img.shields.io/badge/Open%20to-Remote%20ML%20%26%20SWE-0F766E?style=flat-square)
+
 </div>
 
 ---
 
-## About
+### 🔭 Currently
 
-- Final-year CSE student, expected graduation December 2026 (CGPA 3.58 / 4.00)
-- Interested in **machine learning and NLP**, with software development skills to ship products
-- Currently working on my undergraduate thesis (federated multi-modal learning) and backend integration for TeamFlow
+- Undergraduate thesis: federated multi-modal learning for skin disease classification
+- Backend integration for TeamFlow (Node.js, NestJS, PostgreSQL)
 - Looking for **remote machine learning and software engineering roles**
 
-## Featured projects
+### 🧠 Highlights
+
+- Built **CV Lens**, an AI resume analyzer that runs in the browser with Sentence-BERT
+- Found and fixed data leakage in an ML evaluation, then rebuilt it with duplicates removed
+- Shipped full-stack apps on Vercel: an e-commerce shop and a team management SaaS
+
+### 🚀 Featured projects
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
-| **CV Lens** | AI resume analyzer and job matching platform. Runs in the browser. | JavaScript, Transformers.js, Sentence-BERT | [Live](https://cv-lens-ai.vercel.app) · [Code](https://github.com/tanjina-nisa/cv-lens) |
-| **Bazaar** | Online shop with admin and customer flows, cart, and orders | Node.js, MongoDB, REST API | [Live](https://bazaar-online-shop.vercel.app) · [Code](https://github.com/tanjina-nisa/bazaar-shop) |
-| **TeamFlow** | Team and project management SaaS with Kanban and sprints | Next.js, NestJS, PostgreSQL, Socket.IO | [Live demo](https://teamflow-saas-ivory.vercel.app) · [Code](https://github.com/tanjina-nisa/teamflow) |
-| **Mini 8-bit Accumulator CPU** | CPU built in VHDL, from 1-bit full adder up to the 8-bit datapath | VHDL | [Code](https://github.com/tanjina-nisa/VLSI-Projects) |
+| **CV Lens** | AI resume analyzer and job matching platform | JavaScript, Transformers.js, Sentence-BERT | [Live](https://cv-lens-ai.vercel.app) · [Code](https://github.com/tanjina-nisa/cv-lens) |
+| **Bazaar** | Online shop with admin and customer flows | Node.js, MongoDB, REST API | [Live](https://bazaar-online-shop.vercel.app) · [Code](https://github.com/tanjina-nisa/bazaar-shop) |
+| **TeamFlow** | Team and project management SaaS | Next.js, NestJS, PostgreSQL, Socket.IO | [Live demo](https://teamflow-saas-ivory.vercel.app) · [Code](https://github.com/tanjina-nisa/teamflow) |
+| **Mini 8-bit CPU** | CPU built in VHDL, from full adder to datapath | VHDL | [Code](https://github.com/tanjina-nisa/VLSI-Projects) |
 
-## Team projects
+### 👥 Team projects
 
-- **CV Scanning & Candidate Ranking:** NLP resume screening with SBERT and DistilBERT. [Code](https://github.com/tanjina-nisa/CV-Scanning-Job-Candidate-Ranking-System)
-- **Matrinest:** Pregnancy care platform. I built the full frontend. [Code](https://github.com/tanjina-nisa/Matrinest-Pregnancy-Care-Platform)
-- **Lost & Found Management System:** I designed the database (ER diagram, schema, documentation). [Code](https://github.com/tanjina-nisa/Lost-and-found-management-system)
-- **Embedded systems:** Line-follower robot with plant watering, and a footstep energy harvesting system. [Robot](https://github.com/tanjina-nisa/Robotics/tree/main/line-follower-plant-watering) · [Footstep system](https://github.com/tanjina-nisa/Microprocessor-and-Microcontroller)
+- **CV Scanning & Candidate Ranking:** NLP resume screening with SBERT and DistilBERT · [Code](https://github.com/tanjina-nisa/CV-Scanning-Job-Candidate-Ranking-System)
+- **Matrinest:** Pregnancy care platform, full frontend · [Code](https://github.com/tanjina-nisa/Matrinest-Pregnancy-Care-Platform)
+- **Lost & Found:** Database design, ER diagram, and documentation · [Code](https://github.com/tanjina-nisa/Lost-and-found-management-system)
+- **Embedded systems:** Line-follower robot and footstep energy harvesting · [Robot](https://github.com/tanjina-nisa/Robotics/tree/main/line-follower-plant-watering) · [Footstep](https://github.com/tanjina-nisa/Microprocessor-and-Microcontroller)
 
-## Experience
+### 💼 Experience
 
-- **Software Developer Intern | Project Coordination**, Cyber Bit Byte, Dhaka (Aug – Oct 2026): backend APIs, CRUD, authentication, QA coordination
-- **Frontend Developer Intern**, Eutropia IT, Remote (Aug – Dec 2026): responsive web interfaces
+- **Software Developer Intern | Project Coordination**, Cyber Bit Byte, Dhaka (Aug – Oct 2026)
+- **Frontend Developer Intern**, Eutropia IT, Remote (Aug – Dec 2026)
 
-## Skills
+### 🛠 Skills
 
 **Languages:** ![Python](https://img.shields.io/badge/Python-0F766E?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-0F766E?style=flat-square&logo=javascript&logoColor=white) ![C](https://img.shields.io/badge/C-0F766E?style=flat-square&logo=c&logoColor=white) ![Go](https://img.shields.io/badge/Go-0F766E?style=flat-square&logo=go&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-0F766E?style=flat-square) ![VHDL](https://img.shields.io/badge/VHDL-0F766E?style=flat-square)
 
@@ -56,14 +66,7 @@ Final-year CSE student at the University of Asia Pacific, Dhaka
 
 **Embedded:** ![Arduino](https://img.shields.io/badge/Arduino-0F766E?style=flat-square&logo=arduino&logoColor=white) ![Embedded C](https://img.shields.io/badge/Embedded%20C-0F766E?style=flat-square)
 
-## GitHub stats
-
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=tanjina-nisa&show_icons=true&hide_border=true&title_color=2DD4BF&icon_color=2DD4BF&text_color=B7B2A7&bg_color=0E1513" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanjina-nisa&layout=compact&hide_border=true&title_color=2DD4BF&text_color=B7B2A7&bg_color=0E1513" alt="Top languages" />
-</p>
-
-## Education
+### 🎓 Education
 
 **B.Sc. in Computer Science & Engineering**, University of Asia Pacific, Dhaka (2023 – December 2026, expected)
 
